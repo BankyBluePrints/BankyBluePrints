@@ -22,11 +22,13 @@ My current work includes reusable agentic architecture patterns, multi-agent cod
 
 ### 🎓 Johns Hopkins Agentic AI program
 
-I completed the 16-week **Agentic AI program from Johns Hopkins University**, with 100% completion across weekly assessments and three graded projects:
+I completed the 16-week **Agentic AI program from Johns Hopkins University**, with 100% completion across weekly assessments. The three projects featured on my verified e-portfolio:
 
-- **Mortgage Underwriter** — an agentic mortgage-assessment workflow
-- **Healthcare Human-in-the-Loop Assistant** — a healthcare workflow with human oversight
-- **Financial Research Analyst** — an agentic system for structured financial research
+- **Multi-Agent Mortgage Underwriting** — specialist agents with human review of consequential decisions
+- **Autonomous Financial Research Analyst** — an agent that selects tools and grounds research in evidence
+- **DualLens Analytics** — multi-source RAG with systematic LLM-as-judge evaluation
+
+Along the way I also built many other hands-on projects, including a **Healthcare Human-in-the-Loop Assistant** — a healthcare workflow with human oversight.
 
 Explore the supporting portfolio:
 
